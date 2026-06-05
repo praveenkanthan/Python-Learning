@@ -1,0 +1,27 @@
+What is programming language and Operating System
+
+# Programming Language:
+Programming language is a pre-defined words that are combined into a program to perform pre-defined tasks
+
+# Operating System
+Operating system is a place where program runs and mainly it is about maintaining input/output, storages in a machines
+
+# Computer Memory
+There are two types of Memory
+
+1. Volatile  ----> Temporary Memory like RAM, Cache and Register
+2. Non-Volatile ----> Permanent Memory like Hard Disk,Floppy, CD, Pen drive and etc..,
+
+What is Source Code, Byte Code and Machine Code
+
+Source Code ----> The code written to develop the application in python
+
+Byte Code ----> The code generated after the compilation of source code.
+
+Machine Code ----> The code which generates after interpretation of byte code
+
+
+Types of Errors in Python:
+
+Syntax Error
+Run-Time Error
